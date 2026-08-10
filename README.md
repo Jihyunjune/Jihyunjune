@@ -8,7 +8,7 @@
 
 ### 🔬 Current Research
 
-- **SPEED** `Processing`
+- **SPEED** `Progressing`
   - Third author of a manuscript studying **layer-asymmetric KV visibility** for efficient long-context LLM inference.
 
 - **BOLTLEAP** `AAAI 2027 Submission`
