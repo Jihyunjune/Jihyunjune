@@ -8,7 +8,7 @@
 
 ### 🔬 Current Research
 
-- **SPEED** `NeurIPS 2026 Submission`
+- **SPEED** `Processing`
   - Third author of a manuscript studying **layer-asymmetric KV visibility** for efficient long-context LLM inference.
 
 - **BOLTLEAP** `AAAI 2027 Submission`
