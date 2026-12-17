@@ -1,55 +1,65 @@
-## Hyunjune Ji
+# Hyunjune Ji
 
-**AI Engineer Intern at Treasurer Global** · **Undergraduate Researcher**  
-B.S. in Artificial Intelligence, The Catholic University of Korea · GPA **4.24/4.50** · Expected 2027
+**AI Engineer Intern at Treasurer Global** · Undergraduate Researcher  
+B.S. in Artificial Intelligence, The Catholic University of Korea · Expected 2027 · GPA **4.24/4.50**
 
-[Email](mailto:hyunjuneji@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyunjune-ji-4a6212236/) · [GitHub](https://github.com/Jihyunjune)
+[Email](mailto:hyunjuneji@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyunjune-ji-4a6212236/)
 
-I build and evaluate **LLM agents for financial journalists**. I design benchmarks for financial Q&A and use retrieval and tool-call logs to trace errors in reported figures.
+I build and evaluate **LLM agents for financial journalists**. I design financial Q&A benchmarks and trace errors in reported figures through retrieval and tool-call logs.
 
-I also study **efficient inference**. Which computations can language and time-series models skip or reuse, and when does that change the answer?
+My research focuses on **efficient inference** for language and time-series models. I study which computations models can skip or reuse while preserving accuracy.
 
-### 📈 Financial AI Projects
+## Selected Projects
 
-**[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)** · NH Futures REST API Pioneer  
-[Dashboard](https://semantic-alpha.pages.dev/) · [My Contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/tree/feat/semantic-alpha-final#team)
+| Project | My work |
+|:--|:--|
+| **[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)**<br>NH Futures | Analyzed **2.18 million trades** across 4,770 Kalshi contracts. Used Granger tests to identify lead–lag pairs and backtested how LLM reranking changed U.S. futures signals. Built a dashboard to trace signals through simulated execution.<br>[Dashboard](https://semantic-alpha.pages.dev/) · [My contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team) |
+| **[AI Chart Reader](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15)**<br>NAVER Boostcamp | Built two agents that make bullish and bearish cases from the same market news. Linked each claim to its source event so readers can check the evidence.<br>[Demo](https://www.youtube.com/watch?v=5Cz0nStLCY4) |
 
-- Developed an event-driven futures research platform using **2.18 million Kalshi trades** across 4,770 contracts.
-- Investigated economic lead–lag relationships using Granger causality tests and LLM-based semantic reranking.
-- Evaluated statistical and LLM-assisted trading strategies through backtesting and paper trading.
-- Built an interactive dashboard for strategy analysis, trade execution monitoring, and decision tracing.
+<details>
+<summary>Semantic Alpha · Dashboard preview</summary>
 
-**[AI Chart Reader](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15)** · NAVER Boostcamp AI Tech
+<a href="https://semantic-alpha.pages.dev/">
+  <img src="https://raw.githubusercontent.com/Chanhee0129/NH-Futures-Pioneer-1st/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/week08/screenshots/readme/desk_chromium_1440_dark.png" alt="Semantic Alpha dashboard showing simulated futures positions and the rationale for each trading decision" width="720">
+</a>
 
-I built two agents that argue bullish and bearish interpretations of the same market news. Each claim links back to a specific event so readers can check the evidence.
+</details>
 
-### 🔬 Research
+## Research
 
-**[SPEED — Shallow Prefill, Deep Decoding](https://arxiv.org/abs/2605.06105)** · Third author · arXiv preprint · [Code](https://github.com/jeongseokO/SPEED-Official)
+### SPEED — Shallow Prefill, Deep Decoding
 
-SPEED processes most prompt tokens through fewer layers and keeps decoding at full depth. On Llama-3.1-8B with a 128K context, we reduced active KV cache memory by **25%**. My follow-up experiments examine how skipping layers affects information extraction, aggregation, and ranking.
+Seoul National University · SKI-ML · Third author · [arXiv preprint](https://arxiv.org/abs/2605.06105) · [Code](https://github.com/jeongseokO/SPEED-Official)
 
-**BOLTLEAP** · First author · Research in progress
+- We processed most prompt tokens through fewer layers while keeping decoding at full depth. This reduced active KV cache memory by **25%** on Llama-3.1-8B with a 128K context.
+- My follow-up experiments examine how skipping layers affects information extraction, numerical aggregation, and ranking.
 
-I developed a method for skipping transformer blocks using linear maps. I compared forecast error and latency across **171 paths** in a frozen TimesFM 2.5-200M model, measuring up to **1.95× faster GPU-resident inference**.
+### BOLTLEAP — Efficient Time-Series Forecasting
 
-**Explanation-Driven Lifecycle Automation** · KAIST INA Research Group
+The Catholic University of Korea · First author · Research in progress
 
-I study when an LLM should intervene in a learned network controller. During my KAIRI internship, I tested how intervention timing affected performance and how long the effects lasted.
+- I developed a method that uses linear maps to skip transformer blocks in frozen forecasting models.
+- I compared forecast error and latency across **171 paths** in TimesFM 2.5-200M. The fastest path achieved a **1.95× speedup** in GPU-resident inference.
 
-### 🧭 Experience & Education
+### Explanation-Driven Lifecycle Automation
 
-| Period | Role | Organization |
+KAIST · INA Research Group · KAIRI Research Intern
+
+- I tested when an LLM should intervene in a learned network controller and how long the effects lasted as network conditions changed.
+
+## Experience & Education
+
+| Period | Organization | Role or program |
 |:--|:--|:--|
-| Oct 2026 – Present | AI Engineer Intern | Treasurer Global |
-| Oct – Dec 2026 | REST API Pioneer, Cohort 1 | NH Futures |
-| Jun – Aug 2026 | Research Intern, INA Research Group (KAIRI) | KAIST |
-| Dec 2025 – Present | Long-context LLM research, SKI-ML | Seoul National University, GSDS |
-| Dec 2025 – Present | Time-series foundation model research | The Catholic University of Korea |
-| Sep 2025 – Feb 2026 | Boostcamp AI Tech, Cohort 8 · NLP Track | NAVER Connect Foundation |
-| Mar – Jun 2025 | Financial Data Analysis Study Lead | GDG on Campus CUK |
+| Oct 2026 – Present | Treasurer Global | AI Engineer Intern |
+| Oct – Dec 2026 | NH Futures | REST API Pioneer · Cohort 1 |
+| Jun – Aug 2026 | KAIST · INA Research Group | Research Intern · KAIRI |
+| Dec 2025 – Present | Seoul National University · GSDS | Undergraduate Researcher · SKI-ML |
+| Dec 2025 – Present | The Catholic University of Korea | Time-Series Foundation Model Research |
+| Sep 2025 – Feb 2026 | NAVER Connect Foundation | Boostcamp AI Tech · Cohort 8 · NLP Track |
+| Mar – Jun 2025 | GDG on Campus CUK | Financial Data Analysis Study Lead |
 
-### 🛠 Methods & Tools
+## Methods & Tools
 
 **Languages** · `Python` `C++`  
 **AI Systems** · `RAG` `Tool Calling` `LLM Evaluation` `KV Cache Optimization`  
