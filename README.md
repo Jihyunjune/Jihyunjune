@@ -11,9 +11,13 @@ I also study **efficient inference**. Which computations can language and time-s
 
 ### 📈 Financial AI Projects
 
-**[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)** · NH Futures REST API Pioneer · [Dashboard](https://semantic-alpha.pages.dev/)
+**[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)** · NH Futures REST API Pioneer  
+[Dashboard](https://semantic-alpha.pages.dev/) · [My Contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/tree/feat/semantic-alpha-final#team)
 
-Our two-person team collected data on **2.18 million trades** across 4,770 Kalshi contracts. I used Granger tests to find lead–lag relationships between economic events. In a 15-day futures backtest, letting an LLM rerank the pairs changed **1 of 30 signals**. That one trade explained the entire difference in net P&L.
+- Developed an event-driven futures research platform using **2.18 million Kalshi trades** across 4,770 contracts.
+- Investigated economic lead–lag relationships using Granger causality tests and LLM-based semantic reranking.
+- Evaluated statistical and LLM-assisted trading strategies through backtesting and paper trading.
+- Built an interactive dashboard for strategy analysis, trade execution monitoring, and decision tracing.
 
 **[AI Chart Reader](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15)** · NAVER Boostcamp AI Tech
 
