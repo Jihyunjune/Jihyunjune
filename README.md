@@ -11,13 +11,15 @@ My research focuses on **efficient inference** for language and time-series mode
 
 ## Selected Projects
 
-| Project | My work |
-|:--|:--|
-| **[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)**<br>NH Futures | Analyzed **2.18 million trades** across 4,770 Kalshi contracts. Used Granger tests to identify lead–lag pairs and backtested how LLM reranking changed U.S. futures signals. Built a dashboard to trace signals through simulated execution.<br>[Dashboard](https://semantic-alpha.pages.dev/) · [My contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team) |
-| **[AI Chart Reader](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15)**<br>NAVER Boostcamp | Built two agents that make bullish and bearish cases from the same market news. Linked each claim to its source event so readers can check the evidence.<br>[Demo](https://www.youtube.com/watch?v=5Cz0nStLCY4) |
+### Semantic Alpha
+
+NH Futures REST API Pioneer · [Code](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/) · [My contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team)
+
+- Analyzed **2.18 million Kalshi trades** across 4,770 contracts and used Granger tests to identify lead–lag pairs.
+- Backtested how LLM reranking changed U.S. futures signals and built a dashboard linking signals to simulated trades.
 
 <details>
-<summary>Semantic Alpha · Dashboard preview</summary>
+<summary>Preview the dashboard</summary>
 
 <a href="https://semantic-alpha.pages.dev/">
   <img src="https://raw.githubusercontent.com/Chanhee0129/NH-Futures-Pioneer-1st/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/week08/screenshots/readme/desk_chromium_1440_dark.png" alt="Semantic Alpha dashboard showing simulated futures positions and the rationale for each trading decision" width="720">
@@ -25,27 +27,39 @@ My research focuses on **efficient inference** for language and time-series mode
 
 </details>
 
+### AI Chart Reader
+
+NAVER Boostcamp AI Tech · [Code](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15) · [Demo](https://www.youtube.com/watch?v=5Cz0nStLCY4)
+
+- Built two agents that use the same market news to argue bullish and bearish cases.
+- Linked each claim to the underlying news event so readers can check the evidence for both views.
+
+
 ## Research
 
 ### SPEED — Shallow Prefill, Deep Decoding
 
-Seoul National University · SKI-ML · Third author · [arXiv preprint](https://arxiv.org/abs/2605.06105) · [Code](https://github.com/jeongseokO/SPEED-Official)
+Seoul National University · GSDS · SKI-ML Lab · Third Author · [arXiv Preprint](https://arxiv.org/abs/2605.06105) · [Code](https://github.com/jeongseokO/SPEED-Official)
 
-- We processed most prompt tokens through fewer layers while keeping decoding at full depth. This reduced active KV cache memory by **25%** on Llama-3.1-8B with a 128K context.
-- My follow-up experiments examine how skipping layers affects information extraction, numerical aggregation, and ranking.
+- Contributed to research on reducing the computational cost and memory usage of large language models when processing long documents.
+- Evaluated an approach that processes input through fewer transformer layers while retaining all layers during answer generation.
+- Conducted follow-up experiments to investigate how skipping computation affects information extraction, numerical aggregation, and ranking tasks.
 
 ### BOLTLEAP — Efficient Time-Series Forecasting
 
-The Catholic University of Korea · First author · Research in progress
+The Catholic University of Korea · First Author · Ongoing Research
 
-- I developed a method that uses linear maps to skip transformer blocks in frozen forecasting models.
-- I compared forecast error and latency across **171 paths** in TimesFM 2.5-200M. The fastest path achieved a **1.95× speedup** in GPU-resident inference.
+- Developed a method to accelerate time-series forecasting by skipping intermediate transformer layers without retraining the original model.
+- Used linear transformations to estimate the outputs of skipped layers and preserve information needed for accurate forecasts.
+- Evaluated the trade-off between forecasting accuracy and inference speed on TimesFM and explored its applicability to other foundation models, including Toto and Moirai.
 
 ### Explanation-Driven Lifecycle Automation
 
 KAIST · INA Research Group · KAIRI Research Intern
 
-- I tested when an LLM should intervene in a learned network controller and how long the effects lasted as network conditions changed.
+- Investigated how changing network conditions affect the performance of machine learning-based network controllers.
+- Conducted controlled experiments to evaluate when and how LLMs should intervene to improve network performance.
+- Compared different intervention strategies and analyzed how long their effects persisted.
 
 ## Experience & Education
 
