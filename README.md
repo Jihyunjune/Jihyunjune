@@ -5,18 +5,22 @@ B.S. in Artificial Intelligence, The Catholic University of Korea · Expected 20
 
 [Email](mailto:hyunjuneji@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyunjune-ji-4a6212236/)
 
-I build and evaluate **LLM agents for financial journalists**. I design financial Q&A benchmarks and trace errors in reported figures through retrieval and tool-call logs.
+I'm interested in **how AI can improve real-world decision-making and how we can reliably measure its contribution.**
 
-My research focuses on **efficient inference** for language and time-series models. I study which computations models can skip or reuse while preserving accuracy.
+At Treasurer Global, I develop and evaluate financial AI agents, using real-world questions and feedback from financial journalists to improve the accuracy and reliability of LLM-based systems.
 
-## Selected Projects
+My research explores **LLM evaluation, efficient inference, and time-series foundation models**. I study how models process information, which computations influence their predictions, and how to improve efficiency while preserving accuracy.
 
-### Semantic Alpha
+## 📈 Selected Projects
 
-NH Futures REST API Pioneer · [Code](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/) · [My contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team)
+### Semantic Alpha — AI-Assisted Futures Trading
 
-- Analyzed **2.18 million Kalshi trades** across 4,770 contracts and used Granger tests to identify lead–lag pairs.
-- Backtested how LLM reranking changed U.S. futures signals and built a dashboard linking signals to simulated trades.
+NH Futures REST API Pioneer · [Code](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/) · [My Contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team)
+
+- Developed a quantitative research platform to investigate whether prediction market data and LLM-based economic reasoning can improve trading decisions.
+- Used Granger causality tests to identify lead–lag relationships between economic events and evaluated their economic plausibility using LLMs.
+- Compared statistical and LLM-assisted strategies through backtesting to isolate the contribution of AI to trading performance.
+- Built an interactive dashboard connecting trading signals, decision rationales, and simulated trade execution through the NH Futures REST API.
 
 <details>
 <summary>Preview the dashboard</summary>
@@ -35,7 +39,7 @@ NAVER Boostcamp AI Tech · [Code](https://github.com/boostcampaitech8/pro-nlp-fi
 - Linked each claim to the underlying news event so readers can check the evidence for both views.
 
 
-## Research
+## 🔬 Research
 
 ### SPEED — Shallow Prefill, Deep Decoding
 
@@ -61,7 +65,7 @@ KAIST · INA Research Group · KAIRI Research Intern
 - Conducted controlled experiments to evaluate when and how LLMs should intervene to improve network performance.
 - Compared different intervention strategies and analyzed how long their effects persisted.
 
-## Experience & Education
+## 💼 Experience & Education
 
 | Period | Organization | Role or program |
 |:--|:--|:--|
@@ -73,9 +77,23 @@ KAIST · INA Research Group · KAIRI Research Intern
 | Sep 2025 – Feb 2026 | NAVER Connect Foundation | Boostcamp AI Tech · Cohort 8 · NLP Track |
 | Mar – Jun 2025 | GDG on Campus CUK | Financial Data Analysis Study Lead |
 
-## Methods & Tools
+## 🛠️ Methods & Tools
+
+### Research & Engineering
+
+**Financial AI & Quantitative Research**  
+`Time-Series Analysis` `Statistical Testing` `Backtesting` `Financial NLP`
+
+**LLM Agents & Evaluation**  
+`RAG` `Tool Calling` `Multi-Agent Systems` `Benchmark Design` `LLM-as-a-Judge`
+
+**Efficient AI**  
+`LLM Inference` `KV Cache Optimization` `Layer Skipping` `Model Fine-Tuning`
+
+### Technical Stack
 
 **Languages** · `Python` `C++`  
-**AI Systems** · `RAG` `Tool Calling` `LLM Evaluation` `KV Cache Optimization`  
-**ML & Inference** · `PyTorch` `Hugging Face Transformers` `vLLM` `Qdrant`  
-**Data Analysis** · `pandas` `NumPy` `scikit-learn`
+**Machine Learning** · `PyTorch` `Hugging Face Transformers` `scikit-learn`  
+**LLM Infrastructure** · `vLLM` `Qdrant` `LangChain`  
+**Data Analysis** · `pandas` `NumPy`  
+**Development** · `Git` `GitHub` `REST APIs`
