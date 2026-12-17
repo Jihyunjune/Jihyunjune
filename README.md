@@ -1,50 +1,53 @@
-### About Me
+## Hyunjune Ji
 
-- Undergraduate researcher interested in **efficient foundation model inference**, **long-context LLMs**, **time-series foundation models**, and **learning-enabled systems**.
-- B.S. candidate in Artificial Intelligence at **The Catholic University of Korea**  
-  (GPA: **4.24/4.5**, expected 2027).
-- I study which computations can be **skipped, reused, or approximated** without sacrificing model behavior.
-- Interested in **open-source contributions**, **reproducible research**, and **efficient ML systems**.
+**AI Engineer Intern at Treasurer Global** · **Undergraduate Researcher**  
+B.S. in Artificial Intelligence, The Catholic University of Korea · GPA **4.24/4.50** · Expected 2027
 
-### 🔬 Current Research
+[Email](mailto:hyunjuneji@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyunjune-ji-4a6212236/) · [GitHub](https://github.com/Jihyunjune)
 
-- **SPEED** `Progressing`
-  - Third author of a manuscript studying **layer-asymmetric KV visibility** for efficient long-context LLM inference.
+I build and evaluate **LLM agents for financial journalists**. I design benchmarks for financial Q&A and use retrieval and tool-call logs to trace errors in reported figures.
 
-- **BOLTLEAP** `AAAI 2027 Submission`
-  - Working on **linear state transfer for block skipping** in frozen time-series foundation models.
+I also study **efficient inference**. Which computations can language and time-series models skip or reuse, and when does that change the answer?
 
-- **Explanation-Driven Lifecycle Automation** `Ongoing Collaboration`
-  - Contributing to research with the **INA Research Group** on concept-level diagnosis, lifecycle memory, bounded interventions, and behavioral validation for learned network controllers.
+### 📈 Financial AI Projects
 
-### 🧭 Milestones
+**[Semantic Alpha](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st)** · NH Futures REST API Pioneer · [Dashboard](https://semantic-alpha.pages.dev/)
 
-| Period | Experience |
-|:--|:--|
-| June. 2026 – Present | Learning-Enabled Systems Research Collaboration @ INA Research Group |
-| Dec. 2025 – Present | Long-Context LLM Inference Research Collaboration @ SNU GSDS |
-| Dec. 2025 – Present | Time-Series Foundation Model Inference Research @ The Catholic University of Korea |
-| Oct. 2025 – Feb. 2026 | NLP and LLM Projects @ Naver Boostcamp AI Tech |
+Our two-person team collected data on **2.18 million trades** across 4,770 Kalshi contracts. I used Granger tests to find lead–lag relationships between economic events. In a 15-day futures backtest, letting an LLM rerank the pairs changed **1 of 30 signals**. That one trade explained the entire difference in net P&L.
 
-### 🧠 Research Interests
+**[AI Chart Reader](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15)** · NAVER Boostcamp AI Tech
 
-`Efficient Foundation Model Inference` · `Long-Context LLMs` · `KV-Cache Optimization`  
-`Time-Series Foundation Models` · `Learning-Enabled Systems` · `ML Systems`
+I built two agents that argue bullish and bearish interpretations of the same market news. Each claim links back to a specific event so readers can check the evidence.
 
-### 🛠 Tech Stack
+### 🔬 Research
 
-**Languages**
+**[SPEED — Shallow Prefill, Deep Decoding](https://arxiv.org/abs/2605.06105)** · Third author · arXiv preprint · [Code](https://github.com/jeongseokO/SPEED-Official)
 
-`Python` · `C++`
+SPEED processes most prompt tokens through fewer layers and keeps decoding at full depth. On Llama-3.1-8B with a 128K context, we reduced active KV cache memory by **25%**. My follow-up experiments examine how skipping layers affects information extraction, aggregation, and ranking.
 
-**ML & Systems**
+**BOLTLEAP** · First author · Research in progress
 
-`PyTorch` · `Hugging Face Transformers` · `vLLM` · `Qdrant`
+I developed a method for skipping transformer blocks using linear maps. I compared forecast error and latency across **171 paths** in a frozen TimesFM 2.5-200M model, measuring up to **1.95× faster GPU-resident inference**.
 
-**Research & Applications**
+**Explanation-Driven Lifecycle Automation** · KAIST INA Research Group
 
-`LLM Inference` · `RAG` · `Time-Series Forecasting`
+I study when an LLM should intervene in a learned network controller. During my KAIRI internship, I tested how intervention timing affected performance and how long the effects lasted.
 
-### 📫 Contact
+### 🧭 Experience & Education
 
-[Email](mailto:hyunjuneji@gmail.com) · [GitHub](https://github.com/Jihyunjune)
+| Period | Role | Organization |
+|:--|:--|:--|
+| Oct 2026 – Present | AI Engineer Intern | Treasurer Global |
+| Oct – Dec 2026 | REST API Pioneer, Cohort 1 | NH Futures |
+| Jun – Aug 2026 | Research Intern, INA Research Group (KAIRI) | KAIST |
+| Dec 2025 – Present | Long-context LLM research, SKI-ML | Seoul National University, GSDS |
+| Dec 2025 – Present | Time-series foundation model research | The Catholic University of Korea |
+| Sep 2025 – Feb 2026 | Boostcamp AI Tech, Cohort 8 · NLP Track | NAVER Connect Foundation |
+| Mar – Jun 2025 | Financial Data Analysis Study Lead | GDG on Campus CUK |
+
+### 🛠 Methods & Tools
+
+**Languages** · `Python` `C++`  
+**AI Systems** · `RAG` `Tool Calling` `LLM Evaluation` `KV Cache Optimization`  
+**ML & Inference** · `PyTorch` `Hugging Face Transformers` `vLLM` `Qdrant`  
+**Data Analysis** · `pandas` `NumPy` `scikit-learn`
