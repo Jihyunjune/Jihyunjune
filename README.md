@@ -22,15 +22,6 @@ NH Futures REST API Pioneer · [Code](https://github.com/Chanhee0129/NH-Futures-
 - Compared statistical and LLM-assisted strategies through backtesting to isolate the contribution of AI to trading performance.
 - Built an interactive dashboard connecting trading signals, decision rationales, and simulated trade execution through the NH Futures REST API.
 
-<details>
-<summary>Preview the dashboard</summary>
-
-<a href="https://semantic-alpha.pages.dev/">
-  <img src="https://raw.githubusercontent.com/Chanhee0129/NH-Futures-Pioneer-1st/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/week08/screenshots/readme/desk_chromium_1440_dark.png" alt="Semantic Alpha dashboard showing simulated futures positions and the rationale for each trading decision" width="720">
-</a>
-
-</details>
-
 ### AI Chart Reader
 
 NAVER Boostcamp AI Tech · [Code](https://github.com/boostcampaitech8/pro-nlp-finalproject-nlp-15) · [Demo](https://www.youtube.com/watch?v=5Cz0nStLCY4)
