@@ -15,11 +15,13 @@ My research explores **LLM evaluation, efficient inference, and time-series foun
 
 ### Semantic Alpha — AI-Assisted Futures Trading
 
-NH Futures REST API Pioneer · [Code](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/) · [My Contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team)
+🏆 **1st Place — NH Futures REST API Pioneer, Cohort 1 (2026)**
+
+[Code](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/) · [My Contributions](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st/blob/6c4e1fd2bfeb357cf568768ede8d8bab7c6457fc/README.md#team)
 
 - Developed a quantitative research platform to investigate whether prediction market data and LLM-based economic reasoning can improve trading decisions.
 - Used Granger causality tests to identify lead–lag relationships between economic events and evaluated their economic plausibility using LLMs.
-- Compared statistical and LLM-assisted strategies through backtesting to isolate the contribution of AI to trading performance.
+- Compared statistical and LLM-assisted trading strategies through backtesting to assess the contribution of AI to trading performance.
 - Built an interactive dashboard connecting trading signals, decision rationales, and simulated trade execution through the NH Futures REST API.
 
 ### AI Chart Reader
