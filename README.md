@@ -58,18 +58,6 @@ KAIST · INA Research Group · KAIRI Research Intern
 - Conducted controlled experiments to evaluate when and how LLMs should intervene to improve network performance.
 - Compared different intervention strategies and analyzed how long their effects persisted.
 
-## 💼 Experience & Education
-
-| Period | Organization | Role or program |
-|:--|:--|:--|
-| Oct 2026 – Present | Treasurer Global | AI Engineer Intern |
-| Oct – Dec 2026 | NH Futures | REST API Pioneer · Cohort 1 |
-| Jun – Aug 2026 | KAIST · INA Research Group | Research Intern · KAIRI |
-| Dec 2025 – Present | Seoul National University · GSDS | Undergraduate Researcher · SKI-ML |
-| Dec 2025 – Present | The Catholic University of Korea | Time-Series Foundation Model Research |
-| Sep 2025 – Feb 2026 | NAVER Connect Foundation | Boostcamp AI Tech · Cohort 8 · NLP Track |
-| Mar – Jun 2025 | GDG on Campus CUK | Financial Data Analysis Study Lead |
-
 ## 🏆 Honors & Awards
 
 ### 🥇 1st Place — NH Futures REST API Pioneer, Cohort 1
@@ -90,6 +78,18 @@ The Catholic University of Korea · Department of Artificial Intelligence
 
 - **Spring 2025** — Academic Excellence Scholarship (우수)
 - **Spring 2023** — Academic Excellence Scholarship, Highest Tier (최우수)
+
+## 💼 Experience & Education
+
+| Period | Organization | Role or program |
+|:--|:--|:--|
+| Oct 2026 – Present | Treasurer Global | AI Engineer Intern |
+| Oct – Dec 2026 | NH Futures | REST API Pioneer · Cohort 1 |
+| Jun – Aug 2026 | KAIST · INA Research Group | Research Intern · KAIRI |
+| Dec 2025 – Present | Seoul National University · GSDS | Undergraduate Researcher · SKI-ML |
+| Dec 2025 – Present | The Catholic University of Korea | Time-Series Foundation Model Research |
+| Sep 2025 – Feb 2026 | NAVER Connect Foundation | Boostcamp AI Tech · Cohort 8 · NLP Track |
+| Mar – Jun 2025 | GDG on Campus CUK | Financial Data Analysis Study Lead |
 
 ## 🛠️ Methods & Tools
 
