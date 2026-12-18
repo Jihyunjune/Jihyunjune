@@ -70,6 +70,20 @@ KAIST · INA Research Group · KAIRI Research Intern
 | Sep 2025 – Feb 2026 | NAVER Connect Foundation | Boostcamp AI Tech · Cohort 8 · NLP Track |
 | Mar – Jun 2025 | GDG on Campus CUK | Financial Data Analysis Study Lead |
 
+## 🏆 Honors & Awards
+
+### 🥇 1st Place — NH Futures REST API Pioneer
+
+NH Futures · December 2026 · [Project](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/)
+
+- Awarded first place in the inaugural NH Futures REST API Pioneer program for Semantic Alpha, a quantitative research platform combining prediction market data, statistical analysis, and LLM-based economic reasoning.
+
+### Excellence Award — 4th CUK Innovation Idea Competition
+
+The Catholic University of Korea · May 2026
+
+- Developed and demonstrated AI CODI 2.0, a multi-agent prototype that helps students generate application drafts grounded in their academic and extracurricular experiences.
+
 ## 🛠️ Methods & Tools
 
 ### Research & Engineering
