@@ -72,17 +72,24 @@ KAIST · INA Research Group · KAIRI Research Intern
 
 ## 🏆 Honors & Awards
 
-### 🥇 1st Place — NH Futures REST API Pioneer
+### 🥇 1st Place — NH Futures REST API Pioneer, Cohort 1
 
 NH Futures · December 2026 · [Project](https://github.com/Chanhee0129/NH-Futures-Pioneer-1st) · [Dashboard](https://semantic-alpha.pages.dev/)
 
-- Awarded first place in the inaugural NH Futures REST API Pioneer program for Semantic Alpha, a quantitative research platform combining prediction market data, statistical analysis, and LLM-based economic reasoning.
+- Won first place for Semantic Alpha, a quantitative research platform that combines prediction market data, statistical analysis, and LLM-based economic reasoning to evaluate futures trading strategies.
 
 ### Excellence Award — 4th CUK Innovation Idea Competition
 
 The Catholic University of Korea · May 2026
 
-- Developed and demonstrated AI CODI 2.0, a multi-agent prototype that helps students generate application drafts grounded in their academic and extracurricular experiences.
+- Developed and demonstrated AI CODI 2.0, a multi-agent AI assistant that helps students draft applications based on their academic records, extracurricular activities, and project experiences.
+
+### Academic Excellence Scholarships
+
+The Catholic University of Korea · Department of Artificial Intelligence
+
+- **Spring 2025** — Academic Excellence Scholarship (우수)
+- **Spring 2023** — Academic Excellence Scholarship, Highest Tier (최우수)
 
 ## 🛠️ Methods & Tools
 
